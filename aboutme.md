@@ -1,14 +1,23 @@
 ---
 layout: page
-title: About me
+title: About Me
+subtitle: Electrical & Electronics Engineering Student
 ---
 
-I am Enes Karaman (**Hellyx**) from Turkey
+Hi, I'm **Enes Karaman**, an Electrical & Electronics Engineering undergraduate at **Bursa Technical University** (Bursa, Türkiye).
 
-- I am begginner of all stuffs.
+I focus on **embedded systems**, **PCB & power electronics design**, **RF / Software-Defined Radio (SDR)**, **autonomous vehicles**, and **open-source software**.
 
-What else do you need?
+### Focus Areas & Tools
 
-### My story
+- **Embedded & Hardware:** C/C++, Python, STM32, ESP32, Arduino, Raspberry Pi, KiCad
+- **RF & Signal Processing:** RTL-SDR, GNU Radio, Digital Signal Processing, MATLAB & Simulink
+- **Systems & Open Source:** Linux, Qt/PyQt, AOSP Custom ROM & Kernel Development, Fusion 360
 
-Im just Hellyx. Im **lazy** and i do something when i bored.
+### Competitions
+
+- **TEKNOFEST 2026 — Underwater Rocket (SARA AUV / ZEMHERİ Team):** Electronics Team Captain (*Finalist*)
+- **TEKNOFEST 2026 — Unmanned Ground Vehicle (LUNA UGV Team):** Electronics Team Captain (*Finalist*)
+- **TEKNOFEST 2025 — Unmanned Ground Vehicle (MATROVER Team):** Electronics Team Member (*3rd Place in Türkiye*)
+
+Outside engineering, I enjoy robotics, open-source tinkering, music production, and cinema.
