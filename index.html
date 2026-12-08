@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261208">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261208b">
 </head>
 <body>
 
@@ -31,19 +31,18 @@
       </a>
 
       <ul class="nav-links">
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#robotics">TEKNOFEST</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="/aboutme/">About Me</a></li>
+        <li><button type="button" class="is-active" data-tab-target="projects">Projects</button></li>
+        <li><button type="button" data-tab-target="teknofest">TEKNOFEST</button></li>
+        <li><button type="button" data-tab-target="skills">Skills</button></li>
+        <li><button type="button" data-tab-target="about">About Me</button></li>
       </ul>
     </div>
   </nav>
 
   <header class="hero">
     <h1>Enes Karaman</h1>
-    <hr class="hero-divider">
     <p class="hero-subtitle">
-      Electrical &amp; Electronics Engineering Student — Building embedded hardware, RF/SDR signal processing tools, power electronics, and autonomous vehicles.
+      Electrical &amp; Electronics Engineering Student — Embedded Systems, RF/SDR Signal Processing, Power Electronics &amp; Autonomous Vehicles
     </p>
     <div class="hero-meta">
       <span class="hero-chip"><i class="fa-solid fa-location-dot"></i>&nbsp; Bursa, Türkiye</span>
@@ -52,274 +51,357 @@
     </div>
   </header>
 
-  <main class="container">
+  <main class="workspace">
 
-    <!-- OPEN-SOURCE & RF/SDR PORTFOLIO -->
-    <section id="projects" class="section">
-      <div class="section-header">
-        <h2 class="section-title">Open-Source &amp; RF / Software Projects</h2>
-        <a class="section-link" href="https://github.com/hestayn?tab=repositories" target="_blank" rel="noopener">All Repositories &rarr;</a>
+    <!-- HORIZONTAL TAB STRIP (LEFT <-> RIGHT) -->
+    <div class="tabs-bar-wrap">
+      <div class="tabs-bar" role="tablist" aria-label="Portfolio sections">
+        <button type="button" role="tab" aria-selected="true" class="tab-btn is-active" data-tab-target="projects">
+          <i class="fa-solid fa-tower-broadcast"></i>
+          <span>Open-Source &amp; RF</span>
+          <span class="tab-count">5</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab-target="teknofest">
+          <i class="fa-solid fa-robot"></i>
+          <span>TEKNOFEST &amp; Robotics</span>
+          <span class="tab-count">3</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab-target="skills">
+          <i class="fa-solid fa-microchip"></i>
+          <span>Technical Skills</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab-target="about">
+          <i class="fa-solid fa-user"></i>
+          <span>About Me</span>
+        </button>
       </div>
+    </div>
 
-      <div class="projects-grid">
-
-        <article class="project-card">
-          <div>
-            <div class="card-top">
-              <h3 class="card-title">
-                <a href="https://github.com/hestayn/sdr-studio" target="_blank" rel="noopener">SDR Studio</a>
-              </h3>
-              <a class="repo-btn" href="https://github.com/hestayn/sdr-studio" target="_blank" rel="noopener">
-                <i class="fa-brands fa-github"></i> GitHub
-              </a>
-            </div>
-            <p class="card-desc">
-              Desktop RTL-SDR receiver and multi-mode decoder built with PyQt5. Features live spectrum &amp; waterfall display, wideband sweep, AM/WFM/NFM/USB/LSB/CW demodulation, CW (Morse), RTTY, APRS/Packet &amp; DTMF decoders, automatic peak detection, antenna calculator, and basic analog TV reception.
-            </p>
-          </div>
-          <div class="tag-list">
-            <span class="tag">Python</span>
-            <span class="tag">PyQt5</span>
-            <span class="tag">RTL-SDR</span>
-            <span class="tag">DSP</span>
-            <span class="tag">RF</span>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="card-top">
-              <h3 class="card-title">
-                <a href="https://github.com/hestayn/adsb_demod_decode" target="_blank" rel="noopener">1090 MHz ADS-B Flight Tracker</a>
-              </h3>
-              <a class="repo-btn" href="https://github.com/hestayn/adsb_demod_decode" target="_blank" rel="noopener">
-                <i class="fa-brands fa-github"></i> GitHub
-              </a>
-            </div>
-            <p class="card-desc">
-              Real-time aircraft telemetry receiver written from scratch in Python &amp; NumPy without external ADS-B decoder libraries. Processes 2 MS/s raw I/Q streams from an RTL-SDR V4 using sliding-window CFAR normalization, preamble detection, PPM demodulation, CRC-24 validation, and odd/even CPR coordinate decoding on a live map.
-            </p>
-          </div>
-          <div class="tag-list">
-            <span class="tag">Python</span>
-            <span class="tag">NumPy</span>
-            <span class="tag">RTL-SDR V4</span>
-            <span class="tag">ADS-B / Mode-S</span>
-            <span class="tag">CFAR &amp; CRC-24</span>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="card-top">
-              <h3 class="card-title">
-                <a href="https://github.com/hestayn/plasma-nexus" target="_blank" rel="noopener">Plasma Nexus</a>
-              </h3>
-              <a class="repo-btn" href="https://github.com/hestayn/plasma-nexus" target="_blank" rel="noopener">
-                <i class="fa-brands fa-github"></i> GitHub
-              </a>
-            </div>
-            <p class="card-desc">
-              Native C++17 &amp; QtQuick OpenGL force-directed graph desktop and Obsidian command center designed for KDE Plasma Activities, achieving an ~28 MB RAM footprint and 0% idle CPU usage.
-            </p>
-          </div>
-          <div class="tag-list">
-            <span class="tag">C++17</span>
-            <span class="tag">QtQuick</span>
-            <span class="tag">OpenGL</span>
-            <span class="tag">KDE Plasma</span>
-            <span class="tag">Linux</span>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="card-top">
-              <h3 class="card-title">
-                <a href="https://github.com/hestayn?tab=repositories" target="_blank" rel="noopener">AOSP Custom ROM &amp; Linux Kernel Trees</a>
-              </h3>
-              <a class="repo-btn" href="https://github.com/hestayn?tab=repositories" target="_blank" rel="noopener">
-                <i class="fa-brands fa-github"></i> GitHub
-              </a>
-            </div>
-            <p class="card-desc">
-              Custom Android ROM compilation, device tree bring-up, vendor trees, and Linux kernel optimization focused on battery efficiency and system responsiveness across Xiaomi and Samsung hardware platforms.
-            </p>
-          </div>
-          <div class="tag-list">
-            <span class="tag">AOSP / LineageOS</span>
-            <span class="tag">Linux Kernel</span>
-            <span class="tag">C</span>
-            <span class="tag">Embedded OS</span>
-          </div>
-        </article>
-
-        <article class="project-card full-span">
-          <div>
-            <div class="card-top">
-              <h3 class="card-title">
-                <a href="https://github.com/hestayn/altyazi_cikarma_toolsu" target="_blank" rel="noopener">Video Subtitle Extraction Tool</a>
-              </h3>
-              <a class="repo-btn" href="https://github.com/hestayn/altyazi_cikarma_toolsu" target="_blank" rel="noopener">
-                <i class="fa-brands fa-github"></i> GitHub
-              </a>
-            </div>
-            <p class="card-desc">
-              Standalone utility for automated subtitle extraction and caption workflow processing from video files.
-            </p>
-          </div>
-          <div class="tag-list">
-            <span class="tag">Python</span>
-            <span class="tag">Automation</span>
-            <span class="tag">Media Tooling</span>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- TEKNOFEST & AUTONOMOUS VEHICLES -->
-    <section id="robotics" class="section">
-      <div class="section-header">
-        <h2 class="section-title">TEKNOFEST &amp; Autonomous Vehicle Teams</h2>
-      </div>
-
-      <div class="projects-grid">
-
-        <article class="project-card">
-          <div>
-            <div class="card-top">
-              <h3 class="card-title">ZEMHERİ — SARA Autonomous Underwater Vehicle</h3>
-              <span class="award-badge">TEKNOFEST 2026 Finalist</span>
-            </div>
-            <p class="role-line">Electronics Team Captain • 2025 – 2026</p>
-            <p class="card-desc">
-              Led electronics design for an autonomous underwater vehicle in the Underwater Rocket category, covering isolated power distribution, Li-ion battery pack sizing, FOC propulsion integration, sensor interfacing, and hardware safety interlocks.
-            </p>
-          </div>
-          <div class="tag-list">
-            <span class="tag">STM32</span>
-            <span class="tag">Avionics</span>
-            <span class="tag">Power Distribution</span>
-            <span class="tag">FOC Motor Drive</span>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="card-top">
-              <h3 class="card-title">LUNA — Unmanned Ground Vehicle (UGV)</h3>
-              <span class="award-badge">TEKNOFEST 2026 Finalist</span>
-            </div>
-            <p class="role-line">Electronics Team Captain • 2025 – 2026</p>
-            <p class="card-desc">
-              Architected dual LiFePO4 battery &amp; BMS power distribution, custom KiCad ESP32/CAN-Bus fault-diagnostics PCB, precision stepper/laser targeting controller PCB, and redundant wireless fail-safe telemetry for a 130 kg autonomous UGV.
-            </p>
-          </div>
-          <div class="tag-list">
-            <span class="tag">KiCad PCB</span>
-            <span class="tag">ESP32</span>
-            <span class="tag">CAN-Bus</span>
-            <span class="tag">LiFePO4 &amp; BMS</span>
-            <span class="tag">LoRa</span>
-          </div>
-        </article>
-
-        <article class="project-card full-span">
-          <div>
-            <div class="card-top">
-              <h3 class="card-title">MATROVER — Unmanned Ground Vehicle (UGV)</h3>
-              <span class="award-badge">TEKNOFEST 2025 — 3rd Place in Türkiye</span>
-            </div>
-            <p class="role-line">Electronics Team Member • 2024 – 2025</p>
-            <p class="card-desc">
-              Designed and assembled onboard fault-detection and targeting subsystem circuits, programmed STM32 &amp; Arduino controllers for closed-loop motor control and sensor fusion, and planned electromechanical PCB enclosures in Fusion 360.
-            </p>
-          </div>
-          <div class="tag-list">
-            <span class="tag">STM32</span>
-            <span class="tag">Arduino</span>
-            <span class="tag">Motor Control</span>
-            <span class="tag">PCB Design</span>
-            <span class="tag">Fusion 360</span>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- TECHNICAL SKILLS -->
-    <section id="skills" class="section">
-      <div class="section-header">
-        <h2 class="section-title">Technical Skills</h2>
-      </div>
-
-      <div class="skills-grid">
-        <div class="skill-box">
-          <h3>Embedded &amp; Programming</h3>
-          <div class="tag-list">
-            <span class="tag">C / C++17</span>
-            <span class="tag">Python (NumPy, PyQt5)</span>
-            <span class="tag">STM32</span>
-            <span class="tag">ESP32</span>
-            <span class="tag">Arduino</span>
-            <span class="tag">Raspberry Pi</span>
-          </div>
+    <!-- SEPARATE TABBED WINDOW -->
+    <div class="tab-window">
+      <div class="window-topbar">
+        <div class="window-dots" aria-hidden="true">
+          <span class="window-dot"></span>
+          <span class="window-dot"></span>
+          <span class="window-dot"></span>
         </div>
-
-        <div class="skill-box">
-          <h3>PCB, RF &amp; Simulation</h3>
-          <div class="tag-list">
-            <span class="tag">KiCad (Schematic &amp; PCB)</span>
-            <span class="tag">RTL-SDR</span>
-            <span class="tag">GNU Radio</span>
-            <span class="tag">MATLAB &amp; Simulink</span>
-            <span class="tag">PSpice / OrCAD</span>
-            <span class="tag">Proteus</span>
-          </div>
-        </div>
-
-        <div class="skill-box">
-          <h3>Power &amp; Communication</h3>
-          <div class="tag-list">
-            <span class="tag">CAN-Bus</span>
-            <span class="tag">UART / SPI / I2C</span>
-            <span class="tag">MAVLink</span>
-            <span class="tag">LoRa</span>
-            <span class="tag">LiFePO4 / Li-ion BMS</span>
-            <span class="tag">FOC Motor Control</span>
-          </div>
-        </div>
-
-        <div class="skill-box">
-          <h3>Systems, OS &amp; CAD</h3>
-          <div class="tag-list">
-            <span class="tag">Linux</span>
-            <span class="tag">QtQuick / OpenGL</span>
-            <span class="tag">AOSP &amp; Kernel Dev</span>
-            <span class="tag">Fusion 360</span>
-            <span class="tag">AutoCAD 2D</span>
-            <span class="tag">Git</span>
-          </div>
+        <p id="window-heading" class="window-heading">portfolio / open-source-rf</p>
+        <div class="window-arrows">
+          <button type="button" class="arrow-btn" data-tab-prev title="Previous tab (Left Arrow)" aria-label="Previous tab">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button type="button" class="arrow-btn" data-tab-next title="Next tab (Right Arrow)" aria-label="Next tab">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
         </div>
       </div>
-    </section>
 
-    <!-- SHORT ABOUT -->
-    <section id="about" class="section">
-      <div class="section-header">
-        <h2 class="section-title">About Me</h2>
-        <a class="section-link" href="/aboutme/">Full Bio &rarr;</a>
+      <!-- TAB 1: OPEN-SOURCE & RF/SDR -->
+      <section class="tab-panel is-active" data-panel="projects" role="tabpanel">
+        <div class="panel-header">
+          <h2 class="panel-title">Open-Source &amp; RF / Software Projects</h2>
+          <a class="panel-action" href="https://github.com/hestayn?tab=repositories" target="_blank" rel="noopener">All Repositories on GitHub &rarr;</a>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div>
+              <div class="card-top">
+                <h3 class="card-title">
+                  <a href="https://github.com/hestayn/sdr-studio" target="_blank" rel="noopener">SDR Studio</a>
+                </h3>
+                <a class="repo-btn" href="https://github.com/hestayn/sdr-studio" target="_blank" rel="noopener">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+              <p class="card-desc">
+                Desktop RTL-SDR receiver and multi-mode decoder built with PyQt5. Features live spectrum &amp; waterfall display, wideband sweep, AM/WFM/NFM/USB/LSB/CW demodulation, CW (Morse), RTTY, APRS/Packet &amp; DTMF decoders, automatic peak detection, antenna calculator, and basic analog TV reception.
+              </p>
+            </div>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">PyQt5</span>
+              <span class="tag">RTL-SDR</span>
+              <span class="tag">DSP</span>
+              <span class="tag">RF</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <div class="card-top">
+                <h3 class="card-title">
+                  <a href="https://github.com/hestayn/adsb_demod_decode" target="_blank" rel="noopener">1090 MHz ADS-B Flight Tracker</a>
+                </h3>
+                <a class="repo-btn" href="https://github.com/hestayn/adsb_demod_decode" target="_blank" rel="noopener">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+              <p class="card-desc">
+                Real-time aircraft telemetry receiver written from scratch in Python &amp; NumPy without external ADS-B decoder libraries. Processes 2 MS/s raw I/Q streams from an RTL-SDR V4 using sliding-window CFAR normalization, preamble detection, PPM demodulation, CRC-24 validation, and odd/even CPR coordinate decoding on a live map.
+              </p>
+            </div>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">RTL-SDR V4</span>
+              <span class="tag">ADS-B / Mode-S</span>
+              <span class="tag">CFAR &amp; CRC-24</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <div class="card-top">
+                <h3 class="card-title">
+                  <a href="https://github.com/hestayn/plasma-nexus" target="_blank" rel="noopener">Plasma Nexus</a>
+                </h3>
+                <a class="repo-btn" href="https://github.com/hestayn/plasma-nexus" target="_blank" rel="noopener">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+              <p class="card-desc">
+                Native C++17 &amp; QtQuick OpenGL force-directed graph desktop and Obsidian command center designed for KDE Plasma Activities, achieving an ~28 MB RAM footprint and 0% idle CPU usage.
+              </p>
+            </div>
+            <div class="tag-list">
+              <span class="tag">C++17</span>
+              <span class="tag">QtQuick</span>
+              <span class="tag">OpenGL</span>
+              <span class="tag">KDE Plasma</span>
+              <span class="tag">Linux</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <div class="card-top">
+                <h3 class="card-title">
+                  <a href="https://github.com/hestayn?tab=repositories" target="_blank" rel="noopener">AOSP Custom ROM &amp; Linux Kernel Trees</a>
+                </h3>
+                <a class="repo-btn" href="https://github.com/hestayn?tab=repositories" target="_blank" rel="noopener">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+              <p class="card-desc">
+                Custom Android ROM compilation, device tree bring-up, vendor trees, and Linux kernel optimization focused on battery efficiency and system responsiveness across Xiaomi and Samsung hardware platforms.
+              </p>
+            </div>
+            <div class="tag-list">
+              <span class="tag">AOSP / LineageOS</span>
+              <span class="tag">Linux Kernel</span>
+              <span class="tag">C</span>
+              <span class="tag">Embedded OS</span>
+            </div>
+          </article>
+
+          <article class="project-card full-span">
+            <div>
+              <div class="card-top">
+                <h3 class="card-title">
+                  <a href="https://github.com/hestayn/altyazi_cikarma_toolsu" target="_blank" rel="noopener">Video Subtitle Extraction Tool</a>
+                </h3>
+                <a class="repo-btn" href="https://github.com/hestayn/altyazi_cikarma_toolsu" target="_blank" rel="noopener">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+              <p class="card-desc">
+                Standalone utility for automated subtitle extraction and caption workflow processing from video files.
+              </p>
+            </div>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Automation</span>
+              <span class="tag">Media Tooling</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- TAB 2: TEKNOFEST & AUTONOMOUS VEHICLES -->
+      <section class="tab-panel" data-panel="teknofest" role="tabpanel">
+        <div class="panel-header">
+          <h2 class="panel-title">TEKNOFEST &amp; Autonomous Vehicle Teams</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div>
+              <div class="card-top">
+                <h3 class="card-title">ZEMHERİ — SARA Autonomous Underwater Vehicle</h3>
+                <span class="award-badge">TEKNOFEST 2026 Finalist</span>
+              </div>
+              <p class="role-line">Electronics Team Captain • 2025 – 2026</p>
+              <p class="card-desc">
+                Led electronics design for an autonomous underwater vehicle in the Underwater Rocket category, covering isolated power distribution, Li-ion battery pack sizing, FOC propulsion integration, sensor interfacing, and hardware safety interlocks.
+              </p>
+            </div>
+            <div class="tag-list">
+              <span class="tag">STM32</span>
+              <span class="tag">Avionics</span>
+              <span class="tag">Power Distribution</span>
+              <span class="tag">FOC Motor Drive</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <div class="card-top">
+                <h3 class="card-title">LUNA — Unmanned Ground Vehicle (UGV)</h3>
+                <span class="award-badge">TEKNOFEST 2026 Finalist</span>
+              </div>
+              <p class="role-line">Electronics Team Captain • 2025 – 2026</p>
+              <p class="card-desc">
+                Architected dual LiFePO4 battery &amp; BMS power distribution, custom KiCad ESP32/CAN-Bus fault-diagnostics PCB, precision stepper/laser targeting controller PCB, and redundant wireless fail-safe telemetry for a 130 kg autonomous UGV.
+              </p>
+            </div>
+            <div class="tag-list">
+              <span class="tag">KiCad PCB</span>
+              <span class="tag">ESP32</span>
+              <span class="tag">CAN-Bus</span>
+              <span class="tag">LiFePO4 &amp; BMS</span>
+              <span class="tag">LoRa</span>
+            </div>
+          </article>
+
+          <article class="project-card full-span">
+            <div>
+              <div class="card-top">
+                <h3 class="card-title">MATROVER — Unmanned Ground Vehicle (UGV)</h3>
+                <span class="award-badge">TEKNOFEST 2025 — 3rd Place in Türkiye</span>
+              </div>
+              <p class="role-line">Electronics Team Member • 2024 – 2025</p>
+              <p class="card-desc">
+                Designed and assembled onboard fault-detection and targeting subsystem circuits, programmed STM32 &amp; Arduino controllers for closed-loop motor control and sensor fusion, and planned electromechanical PCB enclosures in Fusion 360.
+              </p>
+            </div>
+            <div class="tag-list">
+              <span class="tag">STM32</span>
+              <span class="tag">Arduino</span>
+              <span class="tag">Motor Control</span>
+              <span class="tag">PCB Design</span>
+              <span class="tag">Fusion 360</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- TAB 3: TECHNICAL SKILLS -->
+      <section class="tab-panel" data-panel="skills" role="tabpanel">
+        <div class="panel-header">
+          <h2 class="panel-title">Technical Skills &amp; Engineering Stack</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-box">
+            <h3><i class="fa-solid fa-code"></i> Embedded &amp; Programming</h3>
+            <div class="tag-list">
+              <span class="tag">C / C++17</span>
+              <span class="tag">Python (NumPy, PyQt5)</span>
+              <span class="tag">STM32</span>
+              <span class="tag">ESP32</span>
+              <span class="tag">Arduino</span>
+              <span class="tag">Raspberry Pi</span>
+            </div>
+          </div>
+
+          <div class="skill-box">
+            <h3><i class="fa-solid fa-wave-square"></i> PCB, RF &amp; Simulation</h3>
+            <div class="tag-list">
+              <span class="tag">KiCad (Schematic &amp; PCB)</span>
+              <span class="tag">RTL-SDR</span>
+              <span class="tag">GNU Radio</span>
+              <span class="tag">MATLAB &amp; Simulink</span>
+              <span class="tag">PSpice / OrCAD</span>
+              <span class="tag">Proteus</span>
+            </div>
+          </div>
+
+          <div class="skill-box">
+            <h3><i class="fa-solid fa-bolt"></i> Power &amp; Communication</h3>
+            <div class="tag-list">
+              <span class="tag">CAN-Bus</span>
+              <span class="tag">UART / SPI / I2C</span>
+              <span class="tag">MAVLink</span>
+              <span class="tag">LoRa</span>
+              <span class="tag">LiFePO4 / Li-ion BMS</span>
+              <span class="tag">FOC Motor Control</span>
+            </div>
+          </div>
+
+          <div class="skill-box">
+            <h3><i class="fa-brands fa-linux"></i> Systems, OS &amp; CAD</h3>
+            <div class="tag-list">
+              <span class="tag">Linux</span>
+              <span class="tag">QtQuick / OpenGL</span>
+              <span class="tag">AOSP &amp; Kernel Dev</span>
+              <span class="tag">Fusion 360</span>
+              <span class="tag">AutoCAD 2D</span>
+              <span class="tag">Git</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: ABOUT ME -->
+      <section class="tab-panel" data-panel="about" role="tabpanel">
+        <div class="panel-header">
+          <h2 class="panel-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-bio">
+            <p>
+              Hi, I'm <strong>Enes Karaman</strong>, an undergraduate student in <strong>Electrical &amp; Electronics Engineering</strong> at <strong>Bursa Technical University</strong> (expected graduation: 2027).
+            </p>
+            <p>
+              I enjoy designing and building systems across the hardware–software boundary — from schematic capture, PCB layout, and battery/power distribution systems to RF &amp; Software-Defined Radio (SDR) signal processing, microcontroller firmware, and native Linux desktop tools.
+            </p>
+            <p>
+              In <strong>TEKNOFEST</strong> autonomous vehicle competitions, I served as an Electronics Team Member on <strong>MATROVER UGV</strong> (<em>3rd Place in Türkiye, 2025</em>) and as Electronics Team Captain for both <strong>LUNA UGV</strong> (<em>Finalist, 2026</em>) and <strong>ZEMHERİ SARA AUV</strong> (<em>Finalist, 2026</em>).
+            </p>
+            <p>
+              Earlier on, I spent two years building and maintaining custom AOSP-based Android ROMs and optimizing Linux kernels for mobile devices, sparking my long-term interest in embedded operating systems and open-source software.
+            </p>
+          </div>
+
+          <aside class="about-sidebar">
+            <div class="info-panel">
+              <h3>Education &amp; Info</h3>
+              <ul class="info-list">
+                <li><i class="fa-solid fa-building-columns"></i> <span><strong>Bursa Technical University</strong><br>B.Sc. Electrical &amp; Electronics Eng.</span></li>
+                <li><i class="fa-solid fa-location-dot"></i> <span>Bursa, Türkiye</span></li>
+                <li><i class="fa-solid fa-language"></i> <span>Turkish (Native), English (Advanced)</span></li>
+              </ul>
+            </div>
+
+            <div class="info-panel">
+              <h3>Interests</h3>
+              <div class="tag-list">
+                <span class="tag">Robotics</span>
+                <span class="tag">RF &amp; SDR</span>
+                <span class="tag">Open Source</span>
+                <span class="tag">Music Production</span>
+                <span class="tag">Cinema</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- LEFT / RIGHT TAB FOOTER -->
+      <div class="window-footer">
+        <button type="button" class="step-nav-btn" data-tab-prev>
+          <i class="fa-solid fa-arrow-left"></i>
+          <span id="prev-tab-label">About Me</span>
+        </button>
+        <span id="tab-indicator" class="tab-indicator">1 / 4 — Open-Source &amp; RF</span>
+        <button type="button" class="step-nav-btn" data-tab-next>
+          <span id="next-tab-label">TEKNOFEST &amp; Robotics</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
       </div>
-      <div class="about-card">
-        <p>
-          I'm <strong>Enes Karaman</strong>, an Electrical &amp; Electronics Engineering undergraduate at <strong>Bursa Technical University</strong> in Bursa, Türkiye.
-        </p>
-        <p>
-          My work spans custom PCB and power distribution design for autonomous ground and underwater vehicles, Software-Defined Radio (SDR) signal processing, and native Linux / embedded software. Outside engineering, I enjoy open-source development, robotics, music production, and cinema.
-        </p>
-      </div>
-    </section>
+    </div>
 
   </main>
 
@@ -354,5 +436,6 @@
     <p class="copyright">Enes Karaman &bull; 2026</p>
   </footer>
 
+  <script src="/assets/js/tabs.js?v=20261208b"></script>
 </body>
 </html>
