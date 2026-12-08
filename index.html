@@ -2,440 +2,142 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Enes Karaman — Engineering Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Enes Karaman</title>
   <meta name="author" content="Enes Karaman">
-  <meta name="description" content="Enes Karaman — Electrical & Electronics Engineering portfolio: Embedded Systems, RF/SDR, Power Electronics, and Autonomous Vehicles.">
   <meta property="og:site_name" content="Enes Karaman">
-  <meta property="og:title" content="Enes Karaman — Engineering Portfolio">
-  <meta property="og:description" content="Electrical & Electronics Engineering • Embedded Systems, RF/SDR & Autonomous Vehicles">
+  <meta property="og:title" content="Enes Karaman">
   <meta property="og:image" content="https://hestayn.github.io/assets/img/avatar-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hestayn.github.io/">
   <link rel="canonical" href="https://hestayn.github.io/">
   <link rel="icon" type="image/png" href="/assets/img/avatar-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261208b">
+
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.1/css/all.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800">
+  <link rel="stylesheet" href="/assets/css/bootstrap-social.css?v=20261208c">
+  <link rel="stylesheet" href="/assets/css/main.css?v=20261208c">
 </head>
 <body>
 
-  <nav class="site-navbar">
-    <div class="nav-inner">
-      <a class="nav-brand" href="/">Enes Karaman</a>
+  <nav class="navbar navbar-expand-xl navbar-light fixed-top navbar-custom top-nav-regular">
+    <a class="navbar-brand" href="/">Enes Karaman</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-navbar" aria-controls="main-navbar" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
 
-      <a class="nav-avatar" href="/" aria-label="Enes Karaman">
-        <img src="/assets/img/avatar-icon.png" alt="Enes Karaman">
-      </a>
-
-      <ul class="nav-links">
-        <li><button type="button" class="is-active" data-tab-target="projects">Projects</button></li>
-        <li><button type="button" data-tab-target="teknofest">TEKNOFEST</button></li>
-        <li><button type="button" data-tab-target="skills">Skills</button></li>
-        <li><button type="button" data-tab-target="about">About Me</button></li>
+    <div class="collapse navbar-collapse" id="main-navbar">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/projects/">Projects</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/aboutme/">About Me</a>
+        </li>
       </ul>
+    </div>
+
+    <div class="avatar-container">
+      <div class="avatar-img-border">
+        <a href="/">
+          <img alt="Enes Karaman" class="avatar-img" src="/assets/img/avatar-icon.png" />
+        </a>
+      </div>
     </div>
   </nav>
 
-  <header class="hero">
-    <h1>Enes Karaman</h1>
-    <p class="hero-subtitle">
-      Electrical &amp; Electronics Engineering Student — Embedded Systems, RF/SDR Signal Processing, Power Electronics &amp; Autonomous Vehicles
-    </p>
-    <div class="hero-meta">
-      <span class="hero-chip"><i class="fa-solid fa-location-dot"></i>&nbsp; Bursa, Türkiye</span>
-      <span class="hero-chip"><i class="fa-solid fa-graduation-cap"></i>&nbsp; Bursa Technical University (EEE)</span>
-      <a class="hero-chip" href="https://github.com/hestayn" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>&nbsp; github.com/hestayn</a>
-    </div>
-  </header>
-
-  <main class="workspace">
-
-    <!-- HORIZONTAL TAB STRIP (LEFT <-> RIGHT) -->
-    <div class="tabs-bar-wrap">
-      <div class="tabs-bar" role="tablist" aria-label="Portfolio sections">
-        <button type="button" role="tab" aria-selected="true" class="tab-btn is-active" data-tab-target="projects">
-          <i class="fa-solid fa-tower-broadcast"></i>
-          <span>Open-Source &amp; RF</span>
-          <span class="tab-count">5</span>
-        </button>
-        <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab-target="teknofest">
-          <i class="fa-solid fa-robot"></i>
-          <span>TEKNOFEST &amp; Robotics</span>
-          <span class="tab-count">3</span>
-        </button>
-        <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab-target="skills">
-          <i class="fa-solid fa-microchip"></i>
-          <span>Technical Skills</span>
-        </button>
-        <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab-target="about">
-          <i class="fa-solid fa-user"></i>
-          <span>About Me</span>
-        </button>
+<header class="header-section">
+  <div class="intro-header no-img">
+    <div class="container-md">
+      <div class="row">
+        <div class="col-xl-8 offset-xl-2 col-lg-10 offset-lg-1">
+          <div class="page-heading">
+            <h1>Enes Karaman</h1>
+              <hr class="small">
+              <span class="page-subheading">Electrical &amp; Electronics Engineering</span>
+          </div>
+        </div>
       </div>
     </div>
+  </div>
+</header>
 
-    <!-- SEPARATE TABBED WINDOW -->
-    <div class="tab-window">
-      <div class="window-topbar">
-        <div class="window-dots" aria-hidden="true">
-          <span class="window-dot"></span>
-          <span class="window-dot"></span>
-          <span class="window-dot"></span>
-        </div>
-        <p id="window-heading" class="window-heading">portfolio / open-source-rf</p>
-        <div class="window-arrows">
-          <button type="button" class="arrow-btn" data-tab-prev title="Previous tab (Left Arrow)" aria-label="Previous tab">
-            <i class="fa-solid fa-chevron-left"></i>
-          </button>
-          <button type="button" class="arrow-btn" data-tab-next title="Next tab (Right Arrow)" aria-label="Next tab">
-            <i class="fa-solid fa-chevron-right"></i>
-          </button>
-        </div>
-      </div>
-
-      <!-- TAB 1: OPEN-SOURCE & RF/SDR -->
-      <section class="tab-panel is-active" data-panel="projects" role="tabpanel">
-        <div class="panel-header">
-          <h2 class="panel-title">Open-Source &amp; RF / Software Projects</h2>
-          <a class="panel-action" href="https://github.com/hestayn?tab=repositories" target="_blank" rel="noopener">All Repositories on GitHub &rarr;</a>
-        </div>
-
-        <div class="projects-grid">
-          <article class="project-card">
-            <div>
-              <div class="card-top">
-                <h3 class="card-title">
-                  <a href="https://github.com/hestayn/sdr-studio" target="_blank" rel="noopener">SDR Studio</a>
-                </h3>
-                <a class="repo-btn" href="https://github.com/hestayn/sdr-studio" target="_blank" rel="noopener">
-                  <i class="fa-brands fa-github"></i> GitHub
-                </a>
-              </div>
-              <p class="card-desc">
-                Desktop RTL-SDR receiver and multi-mode decoder built with PyQt5. Features live spectrum &amp; waterfall display, wideband sweep, AM/WFM/NFM/USB/LSB/CW demodulation, CW (Morse), RTTY, APRS/Packet &amp; DTMF decoders, automatic peak detection, antenna calculator, and basic analog TV reception.
-              </p>
-            </div>
-            <div class="tag-list">
-              <span class="tag">Python</span>
-              <span class="tag">PyQt5</span>
-              <span class="tag">RTL-SDR</span>
-              <span class="tag">DSP</span>
-              <span class="tag">RF</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div>
-              <div class="card-top">
-                <h3 class="card-title">
-                  <a href="https://github.com/hestayn/adsb_demod_decode" target="_blank" rel="noopener">1090 MHz ADS-B Flight Tracker</a>
-                </h3>
-                <a class="repo-btn" href="https://github.com/hestayn/adsb_demod_decode" target="_blank" rel="noopener">
-                  <i class="fa-brands fa-github"></i> GitHub
-                </a>
-              </div>
-              <p class="card-desc">
-                Real-time aircraft telemetry receiver written from scratch in Python &amp; NumPy without external ADS-B decoder libraries. Processes 2 MS/s raw I/Q streams from an RTL-SDR V4 using sliding-window CFAR normalization, preamble detection, PPM demodulation, CRC-24 validation, and odd/even CPR coordinate decoding on a live map.
-              </p>
-            </div>
-            <div class="tag-list">
-              <span class="tag">Python</span>
-              <span class="tag">NumPy</span>
-              <span class="tag">RTL-SDR V4</span>
-              <span class="tag">ADS-B / Mode-S</span>
-              <span class="tag">CFAR &amp; CRC-24</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div>
-              <div class="card-top">
-                <h3 class="card-title">
-                  <a href="https://github.com/hestayn/plasma-nexus" target="_blank" rel="noopener">Plasma Nexus</a>
-                </h3>
-                <a class="repo-btn" href="https://github.com/hestayn/plasma-nexus" target="_blank" rel="noopener">
-                  <i class="fa-brands fa-github"></i> GitHub
-                </a>
-              </div>
-              <p class="card-desc">
-                Native C++17 &amp; QtQuick OpenGL force-directed graph desktop and Obsidian command center designed for KDE Plasma Activities, achieving an ~28 MB RAM footprint and 0% idle CPU usage.
-              </p>
-            </div>
-            <div class="tag-list">
-              <span class="tag">C++17</span>
-              <span class="tag">QtQuick</span>
-              <span class="tag">OpenGL</span>
-              <span class="tag">KDE Plasma</span>
-              <span class="tag">Linux</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div>
-              <div class="card-top">
-                <h3 class="card-title">
-                  <a href="https://github.com/hestayn?tab=repositories" target="_blank" rel="noopener">AOSP Custom ROM &amp; Linux Kernel Trees</a>
-                </h3>
-                <a class="repo-btn" href="https://github.com/hestayn?tab=repositories" target="_blank" rel="noopener">
-                  <i class="fa-brands fa-github"></i> GitHub
-                </a>
-              </div>
-              <p class="card-desc">
-                Custom Android ROM compilation, device tree bring-up, vendor trees, and Linux kernel optimization focused on battery efficiency and system responsiveness across Xiaomi and Samsung hardware platforms.
-              </p>
-            </div>
-            <div class="tag-list">
-              <span class="tag">AOSP / LineageOS</span>
-              <span class="tag">Linux Kernel</span>
-              <span class="tag">C</span>
-              <span class="tag">Embedded OS</span>
-            </div>
-          </article>
-
-          <article class="project-card full-span">
-            <div>
-              <div class="card-top">
-                <h3 class="card-title">
-                  <a href="https://github.com/hestayn/altyazi_cikarma_toolsu" target="_blank" rel="noopener">Video Subtitle Extraction Tool</a>
-                </h3>
-                <a class="repo-btn" href="https://github.com/hestayn/altyazi_cikarma_toolsu" target="_blank" rel="noopener">
-                  <i class="fa-brands fa-github"></i> GitHub
-                </a>
-              </div>
-              <p class="card-desc">
-                Standalone utility for automated subtitle extraction and caption workflow processing from video files.
-              </p>
-            </div>
-            <div class="tag-list">
-              <span class="tag">Python</span>
-              <span class="tag">Automation</span>
-              <span class="tag">Media Tooling</span>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <!-- TAB 2: TEKNOFEST & AUTONOMOUS VEHICLES -->
-      <section class="tab-panel" data-panel="teknofest" role="tabpanel">
-        <div class="panel-header">
-          <h2 class="panel-title">TEKNOFEST &amp; Autonomous Vehicle Teams</h2>
-        </div>
-
-        <div class="projects-grid">
-          <article class="project-card">
-            <div>
-              <div class="card-top">
-                <h3 class="card-title">ZEMHERİ — SARA Autonomous Underwater Vehicle</h3>
-                <span class="award-badge">TEKNOFEST 2026 Finalist</span>
-              </div>
-              <p class="role-line">Electronics Team Captain • 2025 – 2026</p>
-              <p class="card-desc">
-                Led electronics design for an autonomous underwater vehicle in the Underwater Rocket category, covering isolated power distribution, Li-ion battery pack sizing, FOC propulsion integration, sensor interfacing, and hardware safety interlocks.
-              </p>
-            </div>
-            <div class="tag-list">
-              <span class="tag">STM32</span>
-              <span class="tag">Avionics</span>
-              <span class="tag">Power Distribution</span>
-              <span class="tag">FOC Motor Drive</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div>
-              <div class="card-top">
-                <h3 class="card-title">LUNA — Unmanned Ground Vehicle (UGV)</h3>
-                <span class="award-badge">TEKNOFEST 2026 Finalist</span>
-              </div>
-              <p class="role-line">Electronics Team Captain • 2025 – 2026</p>
-              <p class="card-desc">
-                Architected dual LiFePO4 battery &amp; BMS power distribution, custom KiCad ESP32/CAN-Bus fault-diagnostics PCB, precision stepper/laser targeting controller PCB, and redundant wireless fail-safe telemetry for a 130 kg autonomous UGV.
-              </p>
-            </div>
-            <div class="tag-list">
-              <span class="tag">KiCad PCB</span>
-              <span class="tag">ESP32</span>
-              <span class="tag">CAN-Bus</span>
-              <span class="tag">LiFePO4 &amp; BMS</span>
-              <span class="tag">LoRa</span>
-            </div>
-          </article>
-
-          <article class="project-card full-span">
-            <div>
-              <div class="card-top">
-                <h3 class="card-title">MATROVER — Unmanned Ground Vehicle (UGV)</h3>
-                <span class="award-badge">TEKNOFEST 2025 — 3rd Place in Türkiye</span>
-              </div>
-              <p class="role-line">Electronics Team Member • 2024 – 2025</p>
-              <p class="card-desc">
-                Designed and assembled onboard fault-detection and targeting subsystem circuits, programmed STM32 &amp; Arduino controllers for closed-loop motor control and sensor fusion, and planned electromechanical PCB enclosures in Fusion 360.
-              </p>
-            </div>
-            <div class="tag-list">
-              <span class="tag">STM32</span>
-              <span class="tag">Arduino</span>
-              <span class="tag">Motor Control</span>
-              <span class="tag">PCB Design</span>
-              <span class="tag">Fusion 360</span>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <!-- TAB 3: TECHNICAL SKILLS -->
-      <section class="tab-panel" data-panel="skills" role="tabpanel">
-        <div class="panel-header">
-          <h2 class="panel-title">Technical Skills &amp; Engineering Stack</h2>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-box">
-            <h3><i class="fa-solid fa-code"></i> Embedded &amp; Programming</h3>
-            <div class="tag-list">
-              <span class="tag">C / C++17</span>
-              <span class="tag">Python (NumPy, PyQt5)</span>
-              <span class="tag">STM32</span>
-              <span class="tag">ESP32</span>
-              <span class="tag">Arduino</span>
-              <span class="tag">Raspberry Pi</span>
-            </div>
-          </div>
-
-          <div class="skill-box">
-            <h3><i class="fa-solid fa-wave-square"></i> PCB, RF &amp; Simulation</h3>
-            <div class="tag-list">
-              <span class="tag">KiCad (Schematic &amp; PCB)</span>
-              <span class="tag">RTL-SDR</span>
-              <span class="tag">GNU Radio</span>
-              <span class="tag">MATLAB &amp; Simulink</span>
-              <span class="tag">PSpice / OrCAD</span>
-              <span class="tag">Proteus</span>
-            </div>
-          </div>
-
-          <div class="skill-box">
-            <h3><i class="fa-solid fa-bolt"></i> Power &amp; Communication</h3>
-            <div class="tag-list">
-              <span class="tag">CAN-Bus</span>
-              <span class="tag">UART / SPI / I2C</span>
-              <span class="tag">MAVLink</span>
-              <span class="tag">LoRa</span>
-              <span class="tag">LiFePO4 / Li-ion BMS</span>
-              <span class="tag">FOC Motor Control</span>
-            </div>
-          </div>
-
-          <div class="skill-box">
-            <h3><i class="fa-brands fa-linux"></i> Systems, OS &amp; CAD</h3>
-            <div class="tag-list">
-              <span class="tag">Linux</span>
-              <span class="tag">QtQuick / OpenGL</span>
-              <span class="tag">AOSP &amp; Kernel Dev</span>
-              <span class="tag">Fusion 360</span>
-              <span class="tag">AutoCAD 2D</span>
-              <span class="tag">Git</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- TAB 4: ABOUT ME -->
-      <section class="tab-panel" data-panel="about" role="tabpanel">
-        <div class="panel-header">
-          <h2 class="panel-title">About Me</h2>
-        </div>
-
-        <div class="about-grid">
-          <div class="about-bio">
-            <p>
-              Hi, I'm <strong>Enes Karaman</strong>, an undergraduate student in <strong>Electrical &amp; Electronics Engineering</strong> at <strong>Bursa Technical University</strong> (expected graduation: 2027).
-            </p>
-            <p>
-              I enjoy designing and building systems across the hardware–software boundary — from schematic capture, PCB layout, and battery/power distribution systems to RF &amp; Software-Defined Radio (SDR) signal processing, microcontroller firmware, and native Linux desktop tools.
-            </p>
-            <p>
-              In <strong>TEKNOFEST</strong> autonomous vehicle competitions, I served as an Electronics Team Member on <strong>MATROVER UGV</strong> (<em>3rd Place in Türkiye, 2025</em>) and as Electronics Team Captain for both <strong>LUNA UGV</strong> (<em>Finalist, 2026</em>) and <strong>ZEMHERİ SARA AUV</strong> (<em>Finalist, 2026</em>).
-            </p>
-            <p>
-              Earlier on, I spent two years building and maintaining custom AOSP-based Android ROMs and optimizing Linux kernels for mobile devices, sparking my long-term interest in embedded operating systems and open-source software.
-            </p>
-          </div>
-
-          <aside class="about-sidebar">
-            <div class="info-panel">
-              <h3>Education &amp; Info</h3>
-              <ul class="info-list">
-                <li><i class="fa-solid fa-building-columns"></i> <span><strong>Bursa Technical University</strong><br>B.Sc. Electrical &amp; Electronics Eng.</span></li>
-                <li><i class="fa-solid fa-location-dot"></i> <span>Bursa, Türkiye</span></li>
-                <li><i class="fa-solid fa-language"></i> <span>Turkish (Native), English (Advanced)</span></li>
-              </ul>
-            </div>
-
-            <div class="info-panel">
-              <h3>Interests</h3>
-              <div class="tag-list">
-                <span class="tag">Robotics</span>
-                <span class="tag">RF &amp; SDR</span>
-                <span class="tag">Open Source</span>
-                <span class="tag">Music Production</span>
-                <span class="tag">Cinema</span>
-              </div>
-            </div>
-          </aside>
-        </div>
-      </section>
-
-      <!-- LEFT / RIGHT TAB FOOTER -->
-      <div class="window-footer">
-        <button type="button" class="step-nav-btn" data-tab-prev>
-          <i class="fa-solid fa-arrow-left"></i>
-          <span id="prev-tab-label">About Me</span>
-        </button>
-        <span id="tab-indicator" class="tab-indicator">1 / 4 — Open-Source &amp; RF</span>
-        <button type="button" class="step-nav-btn" data-tab-next>
-          <span id="next-tab-label">TEKNOFEST &amp; Robotics</span>
-          <i class="fa-solid fa-arrow-right"></i>
-        </button>
+  <div class="container-md" role="main">
+    <div class="row">
+      <div class="col-xl-8 offset-xl-2 col-lg-10 offset-lg-1">
+        <p class="text-center">
+          <a href="/projects/">Projects</a> &nbsp;&bull;&nbsp; <a href="/aboutme/">About Me</a>
+        </p>
       </div>
     </div>
+  </div>
 
-  </main>
-
-  <footer class="site-footer">
-    <ul class="social-links">
-      <li>
-        <a href="https://github.com/hestayn" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
-          <i class="fa-brands fa-github"></i>
-        </a>
-      </li>
-      <li>
-        <a href="https://www.linkedin.com/in/eneskaraman/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
-          <i class="fa-brands fa-linkedin-in"></i>
-        </a>
-      </li>
-      <li>
-        <a href="https://www.youtube.com/@nhellyx" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube">
-          <i class="fa-brands fa-youtube"></i>
-        </a>
-      </li>
-      <li>
-        <a href="https://t.me/eneskaraman" target="_blank" rel="noopener" title="Telegram" aria-label="Telegram">
-          <i class="fa-brands fa-telegram"></i>
-        </a>
-      </li>
-      <li>
-        <a href="https://www.instagram.com/enesfxnye" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram">
-          <i class="fa-brands fa-instagram"></i>
-        </a>
-      </li>
-    </ul>
-    <p class="copyright">Enes Karaman &bull; 2026</p>
+  <footer>
+    <div class="container-md">
+      <div class="row">
+        <div class="col-xl-8 offset-xl-2 col-lg-10 offset-lg-1">
+          <ul class="list-inline text-center footer-links">
+            <li class="list-inline-item">
+              <a href="https://github.com/hestayn" title="GitHub">
+                <span class="fa-stack fa-lg" aria-hidden="true">
+                  <i class="fas fa-circle fa-stack-2x"></i>
+                  <i class="fab fa-github fa-stack-1x fa-inverse"></i>
+                </span>
+                <span class="sr-only">GitHub</span>
+              </a>
+            </li>
+            <li class="list-inline-item">
+              <a href="https://www.linkedin.com/in/eneskaraman/" title="LinkedIn">
+                <span class="fa-stack fa-lg" aria-hidden="true">
+                  <i class="fas fa-circle fa-stack-2x"></i>
+                  <i class="fab fa-linkedin fa-stack-1x fa-inverse"></i>
+                </span>
+                <span class="sr-only">LinkedIn</span>
+              </a>
+            </li>
+            <li class="list-inline-item">
+              <a href="https://www.youtube.com/@nhellyx" title="YouTube">
+                <span class="fa-stack fa-lg" aria-hidden="true">
+                  <i class="fas fa-circle fa-stack-2x"></i>
+                  <i class="fab fa-youtube fa-stack-1x fa-inverse"></i>
+                </span>
+                <span class="sr-only">YouTube</span>
+              </a>
+            </li>
+            <li class="list-inline-item">
+              <a href="https://t.me/eneskaraman" title="Telegram">
+                <span class="fa-stack fa-lg" aria-hidden="true">
+                  <i class="fas fa-circle fa-stack-2x"></i>
+                  <i class="fab fa-telegram-plane fa-stack-1x fa-inverse"></i>
+                </span>
+                <span class="sr-only">Telegram</span>
+              </a>
+            </li>
+            <li class="list-inline-item">
+              <a href="https://www.instagram.com/enesfxnye" title="Instagram">
+                <span class="fa-stack fa-lg" aria-hidden="true">
+                  <i class="fas fa-circle fa-stack-2x"></i>
+                  <i class="fab fa-instagram fa-stack-1x fa-inverse"></i>
+                </span>
+                <span class="sr-only">Instagram</span>
+              </a>
+            </li>
+          </ul>
+          <p class="copyright text-muted">
+            Enes Karaman
+            &nbsp;&bull;&nbsp;
+            2026
+          </p>
+        </div>
+      </div>
+    </div>
   </footer>
 
-  <script src="/assets/js/tabs.js?v=20261208b"></script>
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha256-4+XzXVhsDmqanXGHaHvgh1gMQKX40OUvDEBTu8JcmNs=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+  <script src="/assets/js/main.js?v=20261208c"></script>
 </body>
 </html>
