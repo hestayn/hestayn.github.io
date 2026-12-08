@@ -1,0 +1,67 @@
+title: Enes Karaman
+author: Enes Karaman
+
+navbar-links:
+  Projects: "/"
+  Tags: "tags"
+  About Me: "aboutme"
+
+avatar: "/assets/img/avatar-icon.png"
+round-avatar: true
+
+social-network-links:
+  github: hestayn
+  linkedin: eneskaraman
+  youtube: "@nhellyx"
+  telegram: eneskaraman
+  instagram: enesfxnye
+
+excerpt_length: 45
+feed_show_excerpt: true
+feed_show_tags: true
+
+navbar-col: "#EAEAEA"
+navbar-text-col: "#404040"
+navbar-border-col: "#DDDDDD"
+page-col: "#FFFFFF"
+text-col: "#404040"
+link-col: "#008AFF"
+hover-col: "#0085A1"
+footer-col: "#EAEAEA"
+footer-text-col: "#777777"
+footer-link-col: "#404040"
+
+date_format: "%B %-d, %Y"
+
+timezone: "Europe/Istanbul"
+markdown: kramdown
+highlighter: rouge
+permalink: /:year-:month-:day-:title/
+paginate: 10
+
+kramdown:
+  input: GFM
+
+defaults:
+  -
+    scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      comments: false
+      social-share: false
+  -
+    scope:
+      path: ""
+    values:
+      layout: "page"
+
+exclude:
+  - CNAME
+  - LICENSE
+  - README.md
+
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap

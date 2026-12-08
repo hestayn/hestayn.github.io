@@ -1,10 +1,12 @@
-var SiteJS = {
+// Dean Attali / Beautiful Jekyll 2020
+
+var BeautifulJekyllJS = {
 
   bigImgEl : null,
   numImgs : null,
 
   init : function() {
-    setTimeout(SiteJS.initNavbar, 10);
+    setTimeout(BeautifulJekyllJS.initNavbar, 10);
 
     // Shorten the navbar after scrolling a little bit down
     $(window).scroll(function() {
@@ -24,7 +26,7 @@ var SiteJS = {
     });
 
     // show the big header image
-    SiteJS.initImgs();
+    BeautifulJekyllJS.initImgs();
   },
 
   initNavbar : function() {
@@ -45,19 +47,19 @@ var SiteJS = {
   initImgs : function() {
     // If the page was large images to randomly select from, choose an image
     if ($("#header-big-imgs").length > 0) {
-      SiteJS.bigImgEl = $("#header-big-imgs");
-      SiteJS.numImgs = SiteJS.bigImgEl.attr("data-num-img");
+      BeautifulJekyllJS.bigImgEl = $("#header-big-imgs");
+      BeautifulJekyllJS.numImgs = BeautifulJekyllJS.bigImgEl.attr("data-num-img");
 
       // 2fc73a3a967e97599c9763d05e564189
       // set an initial image
-      var imgInfo = SiteJS.getImgInfo();
+      var imgInfo = BeautifulJekyllJS.getImgInfo();
       var src = imgInfo.src;
       var desc = imgInfo.desc;
-      SiteJS.setImg(src, desc);
+      BeautifulJekyllJS.setImg(src, desc);
 
       // For better UX, prefetch the next image so that it will already be loaded when we want to show it
       var getNextImg = function() {
-        var imgInfo = SiteJS.getImgInfo();
+        var imgInfo = BeautifulJekyllJS.getImgInfo();
         var src = imgInfo.src;
         var desc = imgInfo.desc;
 
@@ -73,7 +75,7 @@ var SiteJS = {
           // after the animation of fading in the new image is done, prefetch the next one
           //img.one("transitioned webkitTransitionEnd oTransitionEnd MSTransitionEnd", function(){
           setTimeout(function() {
-            SiteJS.setImg(src, desc);
+            BeautifulJekyllJS.setImg(src, desc);
             img.remove();
             getNextImg();
           }, 1000);
@@ -82,16 +84,16 @@ var SiteJS = {
       };
 
       // If there are multiple images, cycle through them
-      if (SiteJS.numImgs > 1) {
+      if (BeautifulJekyllJS.numImgs > 1) {
         getNextImg();
       }
     }
   },
 
   getImgInfo : function() {
-    var randNum = Math.floor((Math.random() * SiteJS.numImgs) + 1);
-    var src = SiteJS.bigImgEl.attr("data-img-src-" + randNum);
-    var desc = SiteJS.bigImgEl.attr("data-img-desc-" + randNum);
+    var randNum = Math.floor((Math.random() * BeautifulJekyllJS.numImgs) + 1);
+    var src = BeautifulJekyllJS.bigImgEl.attr("data-img-src-" + randNum);
+    var desc = BeautifulJekyllJS.bigImgEl.attr("data-img-desc-" + randNum);
 
     return {
       src : src,
@@ -111,4 +113,4 @@ var SiteJS = {
 
 // 2fc73a3a967e97599c9763d05e564189
 
-document.addEventListener('DOMContentLoaded', SiteJS.init);
+document.addEventListener('DOMContentLoaded', BeautifulJekyllJS.init);
